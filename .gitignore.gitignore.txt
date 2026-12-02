@@ -1,0 +1,9 @@
+
+# Ignore all compiled Java files
+*.class
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore other unnecessary files
+.DS_Store
